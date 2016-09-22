@@ -4,7 +4,7 @@
 
 Instructor: Professor Matthew Campisi
 
-TA: Abhimanyu Ghosh and Sravani Bhuma Koppula
+TA: Abhimanyu Ghosh and Sravani Bhuma Koppula  
 Email: ag3657 [AT] nyu [DOT] edu
 
 ##Office Hours:
