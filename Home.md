@@ -4,8 +4,13 @@
 
 Instructor: Professor Matthew Campisi
 
-TA: Abhimanyu Ghosh    
-Email: ag3657 [AT] nyu [DOT] edu
+##TAs:  
+Abhimanyu Ghosh      
+Email: ag3657 [AT] nyu [DOT] edu  
+Chat/GTalk: Aghosh993 [AT] gmail [DOT] com  
+
+Sravani Bhuma Koppula  
+Email: sbk411 [AT] nyu [DOT] edu  
 
 ##Office Hours:
 Please see <https://github.com/Aghosh993/EmbeddedSystems/wiki/Office-Hours>
