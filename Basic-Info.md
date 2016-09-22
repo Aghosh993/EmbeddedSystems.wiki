@@ -5,7 +5,7 @@
 Instructor: Professor Matthew Campisi
 
 TA: Abhimanyu Ghosh  
-Email: ag3657 <AT> nyu [DOT] edu  
+Email: ag3657 [AT] nyu [DOT] edu  
 
 ##Usual TA office hours:  
 My Public calendar is available via Web interface at: https://calendar.google.com/calendar/embed?src=gqehn3j7p5kss9dak4pn8n2rl4%40group.calendar.google.com&ctz=America/New_York  
