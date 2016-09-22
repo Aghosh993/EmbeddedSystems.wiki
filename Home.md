@@ -1,1 +1,8 @@
-Welcome to the EmbeddedSystems wiki!
+#Welcome to the EmbeddedSystems wiki for EE4144 (Intro to Embedded Systems) for Fall 2016!
+
+##Some basic info:
+
+Instructor: Professor Matthew Campisi
+
+TA: Abhimanyu Ghosh  
+Email: ag3657 [AT] nyu [DOT] edu
