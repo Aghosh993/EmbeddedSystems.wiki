@@ -9,4 +9,6 @@ This page lists some good books, websites and various documents available online
 
 ##Websites:
 
+Arduino + Atmega328p pin and alternate function reference: https://www.arduino.cc/en/Hacking/PinMapping168
+
 ##Online references/documents:
