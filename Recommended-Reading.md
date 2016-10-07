@@ -11,4 +11,6 @@ This page lists some good books, websites and various documents available online
 
 Arduino + Atmega328p pin and alternate function reference: https://www.arduino.cc/en/Hacking/PinMapping168
 
+Atmega328p Datasheet (Direct from Atmel!!): http://www.atmel.com/images/Atmel-8271-8-bit-AVR-Microcontroller-ATmega48A-48PA-88A-88PA-168A-168PA-328-328P_datasheet_Complete.pdf
+
 ##Online references/documents:
