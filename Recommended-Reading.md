@@ -18,3 +18,5 @@ Arduino + Atmega328p pin and alternate function reference: https://www.arduino.c
 Atmega328p Datasheet (Direct from Atmel!!): http://www.atmel.com/images/Atmel-8271-8-bit-AVR-Microcontroller-ATmega48A-48PA-88A-88PA-168A-168PA-328-328P_datasheet_Complete.pdf
 
 Atmel timer application note (Contains code examples going over PWM, timer interrupts!!): http://www.atmel.com/Images/Atmel-2505-Setup-and-Use-of-AVR-Timers_ApplicationNote_AVR130.pdf
+
+Atmel SPI App Note: http://www.atmel.com/Images/Atmel-2585-Setup-and-Use-of-the-SPI_ApplicationNote_AVR151.pdf
